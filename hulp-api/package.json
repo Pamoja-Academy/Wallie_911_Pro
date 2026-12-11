@@ -6,6 +6,6 @@
   "engines": { "node": ">=20" },
   "dependencies": {
     "@anthropic-ai/sdk": "0.135.0",
-    "@vercel/oidc": "4.0.1"
+    "@vercel/oidc": "4.0.9"
   }
 }
